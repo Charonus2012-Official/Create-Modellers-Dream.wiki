@@ -11,4 +11,4 @@
 
 - Minecraft 1.21.1
 - NeoForge 54.2.0+
-- Create mod 6.0.10 or later
+- Create mod 6 or later
