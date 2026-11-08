@@ -3,7 +3,6 @@
 ### Core Design Philosophy
 
 - **No custom pathfinding** — reuses Create's native signal system for collision avoidance
-- **No mixins required** — pure event-based integration with Create's schedule API
 - **Wireless routing** — frequency-based network linking (Train Connector network IDs)
 - **Live schedule mutation** — append destinations to active trains without resetting progress
 
